@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Claims intake triage",
+    "summary": "Classify incoming insurance claims by urgency and route to adjusters.",
+    "recommendedApproach": "Rules + ML classification with human review."
+  },
+  {
+    "title": "Vendor contract review",
+    "summary": "Summarize key clauses and flag risky terms before legal review.",
+    "recommendedApproach": "LLM summarization with RAG and mandatory legal approval."
+  },
+  {
+    "title": "Inventory demand forecasting",
+    "summary": "Predict weekly replenishment needs for regional warehouses.",
+    "recommendedApproach": "Traditional ML forecasting with monitoring."
+  },
+  {
+    "title": "Customer feedback synthesis",
+    "summary": "Aggregate and summarize qualitative feedback from surveys.",
+    "recommendedApproach": "LLM summarization with sampling-based QA."
+  },
+  {
+    "title": "Invoice data extraction",
+    "summary": "Extract structured fields from PDF invoices and reconcile with ERP.",
+    "recommendedApproach": "Document extraction pipeline with human validation."
+  }
+]
